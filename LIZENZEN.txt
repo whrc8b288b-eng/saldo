@@ -1,0 +1,5 @@
+Verwendete freie Bausteine
+Fredoka und Nunito: SIL Open Font License 1.1 (openfontlicense.org)
+pdf.js 3.11.174 (Mozilla): Apache License 2.0
+Mammoth 1.6.0 (Michael Williamson): BSD-2-Clause
+JSZip 3.10.1 (Stuart Knightley u. a.): MIT oder GPLv3

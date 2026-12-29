@@ -1,0 +1,21 @@
+<!DOCTYPE html><html lang="de-CH"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Saldo einrichten</title><link rel="stylesheet" href="stil.css"><style>#app{margin:auto;max-width:820px}ol li{margin:.6em 0}</style></head><body><main id="app">
+<h1>Saldo zieht bei dir ein</h1><p>Einmal einrichten, danach läuft alles von selbst. Du brauchst nur ein kostenloses, privates GitHub-Konto. Die Bezeichnungen auf GitHub sind englisch und können leicht abweichen.</p>
+<section class="card mt"><h2>1. Website online stellen</h2><ol>
+<li>Entpacke die ZIP-Datei am Laptop.</li>
+<li>Erstelle auf <a href="https://github.com">github.com</a> ein Konto mit deiner privaten E-Mail und melde dich an.</li>
+<li>Klicke auf «New repository». Name: <b>saldo</b>, Sichtbarkeit: <b>Public</b>. Dann «Create repository».</li>
+<li>Klicke auf «uploading an existing file». Ziehe den <b>Inhalt</b> des entpackten Ordners hinein, also alle Dateien samt den Ordnern «fonts» und «lib». Dann «Commit changes».</li>
+<li>Öffne «Settings», dann «Pages». Bei «Source» wählst du «Deploy from a branch», bei «Branch» <b>main</b> und «/ (root)». Dann «Save».</li>
+<li>Nach ein paar Minuten ist die Seite unter <b>https://DEINNAME.github.io/saldo/</b> erreichbar.</li></ol>
+<p class="soft">Diese Seite ist öffentlich abrufbar. Sie enthält aber nur das Programm und den Startinhalt, nicht deinen Lernstand. Lade keine Kursunterlagen in dieses Repository.</p></section>
+<section class="card mt"><h2>2. Auf dem Handy installieren</h2><p><b>iPhone:</b> Adresse in Safari öffnen, «Teilen», dann «Zum Home-Bildschirm».<br><b>Android:</b> Adresse in Chrome öffnen, Menü mit drei Punkten, dann «Zum Startbildschirm hinzufügen».</p><p>Danach startet Saldo wie eine App, auch ohne Internet. Richte den Abgleich in der installierten App ein, weil sie auf dem iPhone einen eigenen Speicher hat.</p></section>
+<section class="card mt"><h2>3. Handy und Laptop verbinden</h2><ol>
+<li>Erstelle auf GitHub ein zweites Repository. Name: <b>lernstand</b>, Sichtbarkeit: <b>Private</b>. Setze das Häkchen bei «Add a README file».</li>
+<li>Öffne <a href="https://github.com/settings/personal-access-tokens/new">die Seite für einen neuen Schlüssel</a> («Fine-grained personal access token»). Name: Saldo. Wähle ein Ablaufdatum nach deiner Prüfung oder das längste verfügbare.</li>
+<li>Bei «Repository access» wählst du «Only select repositories» und nur <b>lernstand</b>.</li>
+<li>Bei «Permissions» fügst du <b>Contents</b> hinzu und stellst es auf <b>Read and write</b>. Dann «Generate token» und den Schlüssel kopieren.</li>
+<li>Öffne in Saldo «Dein Bau». Trage <b>DEINNAME/lernstand</b> und den Schlüssel ein, dann «Verbinden».</li>
+<li>Klicke auf «Kopplungscode kopieren» und füge ihn auf dem anderen Gerät unter «Dein Bau» ein.</li></ol>
+<p class="soft">Schlüssel und Kopplungscode sind wie Passwörter. Der Schlüssel öffnet nur das Repository «lernstand» und bleibt in deinem Browser gespeichert.</p></section>
+<section class="card mt"><h2>4. Später aktualisieren</h2><p><b>Neuer Unterrichtsstoff:</b> direkt in Saldo unter «Material».<br><b>Neue Programmversion:</b> im Repository «saldo» auf «Add file», «Upload files», neue Dateien hineinziehen. Dein Lernstand bleibt erhalten.</p><p><b>Ohne GitHub:</b> Du kannst auch einfach die Datei «index.html» am Laptop öffnen. Dann bleibt alles auf diesem einen Gerät. Mit «Sicherung herunterladen» und «Datei einlesen» nimmst du den Stand auf ein anderes Gerät mit.</p></section>
+<p class="mt"><a class="btn pri" href="index.html">Zu Saldo</a></p></main></body></html>
